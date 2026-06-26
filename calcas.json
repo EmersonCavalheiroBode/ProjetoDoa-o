@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "peca": "Calça",
+        "sexo": "Masculina",
+        "qualidade": "6/6",
+        "tamanho": "38",
+        "cor": "Azul",
+        "marca": "Pumma",
+        "doador": "Cleiton Barbosa"
+    },
+    {
+        "id": 2,
+        "peca": "Calça",
+        "sexo": "Unisex",
+        "qualidade": "5/6",
+        "tamanho": "36",
+        "cor": "Preta",
+        "marca": "Pumma",
+        "doador": "Arthur Andrade"
+    },
+    {
+        "id": 3,
+        "peca": "Calça",
+        "sexo": "Masculina",
+        "qualidade": "6/6",
+        "tamanho": "35",
+        "cor": "Azul",
+        "marca": "Pumma",
+        "doador": "Gisele da Costa"
+    }
+]

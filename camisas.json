@@ -1,0 +1,39 @@
+[
+    {
+        "id": 3,
+        "peca": "Camisa",
+        "sexo": "Masculino",
+        "qualidade": "6/6",
+        "tamanho": "M",
+        "cor": "Azul",
+        "marca": "Pumma",
+        "doador": "Saimon dos Santos"
+    },
+    {
+        "peca": "Camisa",
+        "sexo": "Masculino",
+        "qualidade": "4/6",
+        "tamanho": "M",
+        "cor": "Verde",
+        "marca": "Nike",
+        "doador": "Saimon"
+    },
+    {
+        "peca": "Camisa",
+        "sexo": "Masculino",
+        "qualidade": "4/6",
+        "tamanho": "M",
+        "cor": "Verde",
+        "marca": "Nike",
+        "doador": "Saimon"
+    },
+    {
+        "peca": "Camisa",
+        "sexo": "Masculino",
+        "qualidade": "4/6",
+        "tamanho": "M",
+        "cor": "Verde",
+        "marca": "Nike",
+        "doador": "Saimon"
+    }
+]

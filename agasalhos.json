@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "peca": "Agasalho",
+        "sexo": "Feminino",
+        "qualidade": "6/6",
+        "tamanho": "G",
+        "cor": "Azul",
+        "marca": "Pumma",
+        "doador": "Kleber Barros"
+    },
+    {
+        "id": 2,
+        "peca": "Agasalho",
+        "sexo": "Unisex",
+        "qualidade": "5/6",
+        "tamanho": "P",
+        "cor": "Preta",
+        "marca": "Pumma",
+        "doador": "Rodrigo dos Santos"
+    },
+    {
+        "id": 3,
+        "peca": "Agasalho",
+        "sexo": "Feminino",
+        "qualidade": "6/6",
+        "tamanho": "G",
+        "cor": "Azul",
+        "marca": "Pumma",
+        "doador": "Kleber Barros"
+    },
+    {
+        "id": 4,
+        "peca": "Agasalho",
+        "sexo": "Feminino",
+        "qualidade": "6/6",
+        "tamanho": "G",
+        "cor": "Azul",
+        "marca": "Pumma",
+        "doador": "Kleber Barros"
+    }
+]
